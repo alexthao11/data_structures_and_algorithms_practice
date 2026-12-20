@@ -1,12 +1,11 @@
 # data_structures_and_algorithms_practice
 
-This repository contains selected homework and lab assignments from Data Structures and Algorithms (CS351 at UW-Milwaukee). 
+Selected homework and lab assignments from Data Structures and Algorithms (CS 351 at UW-Milwaukee, Fall 2025), written in Java.
 
-It demonstrates my work with fundamental aspects in Computer Science, such as:
-
+Topics covered:
 - Dynamic Arrays
 - Linked Lists
 - Binary Search Trees
 - Priority Queues / Heaps
 
-The goal of this repository is to showcase my problem-solving, programming, and data structure & algorithms skills in preparation for software engineering internships.
+All implementation code is my own. Test files were supplied by the course and are included with the instructor's permission.
